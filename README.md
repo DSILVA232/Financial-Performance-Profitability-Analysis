@@ -19,6 +19,9 @@ Sales and Marketing were the only consistently profitable categories, while Oper
 
 The analysis also identified material data classification gaps, with “Unknown” segments representing ~30% of both revenue and expenses — highlighting opportunities for improved financial reporting governance.
 
+Full detailed breakdown can be found here: [Financial Performance Business Report.docx](https://github.com/user-attachments/files/25699665/Financial.Performance.Business.Report.docx)
+
+
 
 ## Data Cleaning/Quality Observations
 
@@ -31,7 +34,8 @@ Full data cleaning breakdown can be found under report file section or download 
 
 ## Dashboard
 
-<img width="1401" height="657" alt="simple_Dashboard" src="https://github.com/user-attachments/assets/e0616a24-db9e-4efa-ade4-79a73c26be26" />
+<img width="1053" height="515" alt="simple_Dashboard" src="https://github.com/user-attachments/assets/bb2ba0c3-47f6-4715-a007-beb2d5ffff2b" />
+
 
 ## Recommendations
 Improve Operational Efficiency
